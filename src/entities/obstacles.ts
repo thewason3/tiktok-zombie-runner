@@ -4,10 +4,10 @@ import * as SkeletonUtils from 'three/examples/jsm/utils/SkeletonUtils.js';
 import RAPIER from '@dimforge/rapier3d-compat';
 import { LANES } from './player';
 
-export const ZOMBIE_MODEL_PATH = '/models/zombie.glb';
-const BOSS_MODEL_PATH = '/models/zombie-boss.glb';
-const BARRIER_PATHS = ['/models/barrier.glb', '/models/plastic-barrier.glb', '/models/barrel.glb'];
-const VEHICLE_PATHS = ['/models/car-pickup.glb', '/models/car-sports.glb'];
+export const ZOMBIE_MODEL_PATH = './models/zombie.glb';
+const BOSS_MODEL_PATH = './models/zombie-boss.glb';
+const BARRIER_PATHS = ['./models/barrier.glb', './models/plastic-barrier.glb', './models/barrel.glb'];
+const VEHICLE_PATHS = ['./models/car-pickup.glb', './models/car-sports.glb'];
 
 export type ObstacleKind = 'barricade' | 'vehicle' | 'zombie';
 

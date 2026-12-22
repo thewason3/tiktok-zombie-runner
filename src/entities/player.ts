@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import RAPIER from '@dimforge/rapier3d-compat';
 
-export const PLAYER_MODEL_PATH = '/models/runner.glb';
+export const PLAYER_MODEL_PATH = './models/runner.glb';
 export const LANES = [-2.4, 0, 2.4] as const;
 
 const GRAVITY = -34;

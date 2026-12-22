@@ -8,10 +8,10 @@ const THICK_FOG_DENSITY = 0.062;
 const RAIN_DROPS = 360;
 
 const BUILDING_PATHS = [
-  '/models/building-a.glb',
-  '/models/building-b.glb',
-  '/models/skyscraper-a.glb',
-  '/models/skyscraper-b.glb',
+  './models/building-a.glb',
+  './models/building-b.glb',
+  './models/skyscraper-a.glb',
+  './models/skyscraper-b.glb',
 ];
 
 export class StreetEnvironment {
@@ -203,7 +203,7 @@ export class StreetEnvironment {
       return root;
     };
 
-    loader.load('/models/street.glb', (g) => {
+    loader.load('./models/street.glb', (g) => {
       const base = prep(g.scene, 0.55);
       for (const slot of this.streetSlots) {
         for (const zOff of [-4, 4]) {
@@ -215,7 +215,7 @@ export class StreetEnvironment {
       }
     });
 
-    loader.load('/models/streetlight.glb', (g) => {
+    loader.load('./models/streetlight.glb', (g) => {
       const base = prep(g.scene);
       for (const { mount, side } of this.lampSlots) {
         const lamp = base.clone(true);
@@ -224,7 +224,7 @@ export class StreetEnvironment {
       }
     });
 
-    loader.load('/models/traffic-light.glb', (g) => {
+    loader.load('./models/traffic-light.glb', (g) => {
       const base = prep(g.scene);
       this.propSlots.forEach((slot, idx) => {
         if (idx % 2 === 0) {
@@ -235,7 +235,7 @@ export class StreetEnvironment {
       });
     });
 
-    loader.load('/models/container.glb', (g) => {
+    loader.load('./models/container.glb', (g) => {
       const base = prep(g.scene, 0.7);
       this.propSlots.forEach((slot, idx) => {
         if (idx % 2 === 1) {
